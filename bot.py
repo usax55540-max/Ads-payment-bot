@@ -9,7 +9,7 @@ from telegram.ext import (ApplicationBuilder, CommandHandler, CallbackQueryHandl
                           MessageHandler, ContextTypes, filters)
 
 # ================== CONFIG (sab kuch Environment Variables me) ==================
-BOT_TOKEN = os.environ["9085661972:AAGtmCT_uK0rXvVIKhMg9ALiS9AdN2Nk3SQ"]
+BOT_TOKEN = os.environ["9262311676:AAFdU00xLhdKo-XqvbTXPfoIW-RR2BaMIuo"]
 PAY_API_KEY = os.environ["gx_6YGzDWEiC2CgnijYqNhMKqKZa74Dd-gL"]
 GATEWAY_URL = os.environ.get("GATEWAY_URL", "https://paymentgatewayapix.apps.bot-hosting.cloud").rstrip("/")
 UPI_ID = os.environ.get("UPI_ID", "vansh111@naviaxis")
